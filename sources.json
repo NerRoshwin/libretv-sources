@@ -1,5 +1,5 @@
 {
-  "name": "LibreTV 自动源列表（2026-12-20 21:00 UTC 实测）",
+  "name": "LibreTV 自动源列表（2026-12-21 23:58 UTC 实测）",
   "version": 3,
   "sources": [
     {
@@ -85,16 +85,6 @@
     {
       "name": "🎬无尽",
       "url": "https://api.wujinapi.com/api.php/provide/vod",
-      "isAdult": false
-    },
-    {
-      "name": "最大",
-      "url": "http://zuidazy.me/api.php/provide/vod/",
-      "isAdult": false
-    },
-    {
-      "name": "🎬最大",
-      "url": "https://api.zuidapi.com/api.php/provide/vod",
       "isAdult": false
     },
     {
@@ -218,11 +208,6 @@
       "isAdult": false
     },
     {
-      "name": "🎬电影天堂",
-      "url": "http://caiji.dyttzyapi.com/api.php/provide/vod",
-      "isAdult": false
-    },
-    {
       "name": "新极品",
       "url": "https://jipinvip1.com/api.php/provide/vod/",
       "isAdult": false
@@ -243,6 +228,11 @@
       "isAdult": false
     },
     {
+      "name": "爱奇艺",
+      "url": "https://iqiyizyapi.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
       "name": "爱坤",
       "url": "https://ikunzyapi.com/api.php/provide/vod/",
       "isAdult": false
@@ -255,11 +245,6 @@
     {
       "name": "🎬U酷",
       "url": "https://api.ukuapi88.com/api.php/provide/vod",
-      "isAdult": false
-    },
-    {
-      "name": "百度云",
-      "url": "https://api.apibdzy.com/api.php/provide/vod",
       "isAdult": false
     },
     {
@@ -283,8 +268,13 @@
       "isAdult": false
     },
     {
-      "name": "爱奇艺",
-      "url": "https://iqiyizyapi.com/api.php/provide/vod",
+      "name": "最大",
+      "url": "http://zuidazy.me/api.php/provide/vod/",
+      "isAdult": false
+    },
+    {
+      "name": "百度云",
+      "url": "https://api.apibdzy.com/api.php/provide/vod",
       "isAdult": false
     },
     {
@@ -300,6 +290,16 @@
     {
       "name": "🎬如意",
       "url": "https://cj.rycjapi.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "🎬最大",
+      "url": "https://api.zuidapi.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "🎬电影天堂",
+      "url": "http://caiji.dyttzyapi.com/api.php/provide/vod",
       "isAdult": false
     },
     {
@@ -334,12 +334,12 @@
     },
     {
       "name": "黑料",
-      "url": "https://www.heiliaozyapi.com/api.php/provide/vod",
+      "url": "https://heiliaozyapi.com/api.php/provide/vod",
       "isAdult": true
     },
     {
       "name": "黑料",
-      "url": "https://heiliaozyapi.com/api.php/provide/vod",
+      "url": "https://www.heiliaozyapi.com/api.php/provide/vod",
       "isAdult": true
     },
     {
